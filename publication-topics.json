@@ -2,7 +2,7 @@
   "version": 1,
   "status": "approved",
   "source": "index.html",
-  "scope": "The 79 entries in Publications; excludes the separate thesis entry.",
+  "scope": "The 80 entries in Publications; excludes the separate thesis entry.",
   "tagging_policy": {
     "editing": "Edit publication-topics.csv: each keyword has its own column, with x for applicable keywords and blanks otherwise. Keep id, year, and title unchanged, then run python3 update-publication-topics.py to regenerate the JSON and browser data. Parent categories are included automatically.",
     "overlap": "Papers may have multiple tags. Tags describe central contributions, core techniques, or the systems being studied, rather than every ingredient used.",
@@ -455,6 +455,22 @@
         "generative-models",
         "image",
         "responsible-genai"
+      ]
+    },
+    {
+      "id": "2025-prompted-artists",
+      "year": 2025,
+      "title": "Identifying Prompted Artist Names from Generated Images",
+      "tags": [
+        "image-forensics",
+        "image",
+        "responsible-genai",
+        "understanding-models"
+      ],
+      "notes": "Recognizes artist names used in prompts, rather than attributing outputs to training examples.",
+      "evidence_urls": [
+        "https://arxiv.org/abs/2507.18633",
+        "https://graceduansu.github.io/IdentifyingPromptedArtists/"
       ]
     },
     {

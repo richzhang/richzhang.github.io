@@ -17,6 +17,7 @@ id,year,title,(Perceptual) Metrics,3D & geometry,Audio,Autoregressive models,Cus
 2026-np-edit,2026,NP-Edit: Learning an Image Editing Model without Image Editing Pairs,,,,,,,x,x,,,x,,x,x,,,,,,,,,
 2026-x-planner,2026,Beyond Simple Edits: X-Planner for Complex Instruction-Based Image Editing,,,,,,,x,,,,x,,x,x,x,,,,,,,,
 2025-fast-data-attribution,2025,Fast Data Attribution for Text-to-Image Models,,,,,,x,x,x,,,x,,x,,,,,,,x,,,
+2025-prompted-artists,2025,Identifying Prompted Artist Names from Generated Images,,,,,,,,,x,,,,x,,,,,,,x,,x,
 2025-long-context-world-models,2025,Long-Context State-Space Video World Models,,,,x,,,x,x,,,x,,,,,,,,,,,,x
 2025-sliderspace,2025,SliderSpace: Decomposing the Visual Capabilities of Diffusion Models,,,,,,,x,,,,x,,x,x,x,,,,x,,,,
 2025-causvid,2025,From Slow Bidirectional to Fast Causal Video Generators,,,,x,,,x,x,,,x,x,,,x,,,,,,,,x
